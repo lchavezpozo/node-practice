@@ -1,0 +1,35 @@
+{
+	"folders": [
+		{
+			"name": "Backend",
+			"path": "backend"
+		},
+		{
+			"name": "Root",
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/.git": true,
+			"**/.svn": true,
+			"**/.hg": true,
+			"**/.DS_Store": true,
+			"**/Thumbs.db": true,
+			"**/node_modules": true,
+			"**/dist": true,
+			"backend": true
+		}
+
+	},
+	"extensions": {
+		"recommendations": [
+			"pkief.material-icon-theme",
+			"dbaeumer.vscode-eslint",
+			"rvest.vs-code-prettier-eslint",
+			"esbenp.prettier-vscode",
+			"usernamehw.errorlens",
+			"eamodio.gitlens"
+		]
+	}
+}
